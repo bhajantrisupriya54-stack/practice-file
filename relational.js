@@ -1,0 +1,7 @@
+console.log(100>1000)
+console.log(50<40)
+console.log(100>=70)
+console.log(900<=700)
+console.log(100==100)
+console.log(500===700)
+console.log(700!=500)
